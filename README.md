@@ -1,36 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 1997 Detailing & Accessories – Website Chính Thức
 
-## Getting Started
+Website tối ưu hiệu năng và giao diện hiện đại cho **1997 Detailing & Accessories – Trung Tâm Nâng Cấp & Chăm Sóc Xe Ninh Thuận** (121 Trần Quang Diệu, P. Văn Hải, TP. Phan Rang - Tháp Chàm, Ninh Thuận).
 
-First, run the development server:
+## Công nghệ sử dụng
+- **Next.js 16 (App Router)** + **React 19** + **TypeScript**
+- **Tailwind CSS v4** (Dark Luxury Studio UI, không dùng jQuery/OwlCarousel nặng nề)
+- Pre-render HTML tốc độ cao, chuẩn SEO tiếng Việt, lọc sản phẩm tức thì, thanh trượt so sánh Trước/Sau tương tác, form đặt lịch kết nối trực tiếp Zalo/Hotline.
 
+## Chỉnh sửa thông tin tiệm & sản phẩm
+- Thông tin cửa hàng, hotline, địa chỉ, link Facebook/Zalo, giờ mở cửa: `src/data/site.ts`
+- Danh mục 7 nhóm sản phẩm, giá bán, dịch vụ, xe thi công, tin tức: `src/data/catalog.ts`
+- Hình ảnh studio: `public/images/`
+
+## Chạy ở máy cá nhân
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Mở trình duyệt tại `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build Production
+```bash
+npm run build
+npm run start
+```
+(Nên deploy lên **Vercel** (miễn phí): ảnh sẽ tự động được nén sang AVIF/WebP và resize theo từng màn hình.)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+> Lưu ý: giá bán, mô tả sản phẩm và các dự án xe thi công hiện là **dữ liệu mẫu** — hãy cập nhật lại theo giá thực tế trong `src/data/catalog.ts` trước khi đưa web lên mạng.
